@@ -9,7 +9,7 @@ const list = async () => {
      console.log(filesInsideFilesFolder);
     } catch (error) {
        if (error.code === 'ENOENT') {
-       throw new Error('FS operation failed');
+        throw new Error('FS operation failed');
       }
   }
 };
