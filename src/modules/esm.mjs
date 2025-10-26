@@ -1,4 +1,4 @@
-import path from 'node:path';
+import path from 'path';
 import { release, version } from 'node:os';
 import { createServer as createServerHttp }from 'node:http';
 import { fileURLToPath } from 'url';
